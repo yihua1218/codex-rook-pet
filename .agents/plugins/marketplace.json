@@ -1,0 +1,20 @@
+{
+  "name": "codex-rook-pet",
+  "interface": {
+    "displayName": "Codex Rook Pet"
+  },
+  "plugins": [
+    {
+      "name": "codex-rook-pet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-rook-pet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

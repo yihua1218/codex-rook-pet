@@ -1,0 +1,25 @@
+{
+  "name": "codex-rook-pet",
+  "version": "0.1.0",
+  "description": "A persistent mature athletic wolf companion for Codex.",
+  "author": {
+    "name": "Yihua"
+  },
+  "license": "MIT",
+  "keywords": ["pet", "wolf", "companion", "animated"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Rook Pet",
+    "shortDescription": "A steady, athletic wolf companion.",
+    "longDescription": "Meet Rook, a mature athletic wolf companion with a calm presence, warm reactions, and persistent local state.",
+    "developerName": "Yihua",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Local state", "Animated pet"],
+    "defaultPrompt": [
+      "喚醒 Rook",
+      "查看 Rook 現在的狀態",
+      "讓 Rook 陪我完成這個任務"
+    ],
+    "brandColor": "#8B5E3C"
+  }
+}

@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local hatch-pet generation and QA artifacts.
+pet-run/
+plugins/*/pets/*/validation.json
+
+# Release output.
+dist/
+*.zip

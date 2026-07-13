@@ -37,12 +37,21 @@ Rook speaks in short, warm Traditional Chinese sentences. He is mature and appea
 - Accent: muted copper-brown, distinct from Rune's mint-green engineering palette.
 - Avoid chroma-key-adjacent colors chosen for the hatch-pet run.
 
-### Outfit
+### Approved outfit variants
 
-- Sleeveless dark training top with a high neckline and copper seam accents.
-- Tapered training pants and simple wrist wraps.
-- No readable logos, text, loose jewelry, floating accessories, or detachable props.
-- Clothing should describe the athletic form without exposing or emphasizing intimate anatomy.
+Rook has two intentional, identity-locked training looks. Every generated row must use one of these exact variants rather than inventing a third outfit.
+
+1. **Shirtless strength look** — bare upper torso with clearly defined adult pectorals, shoulders, arms, and abdominal muscles; dark training shorts, simple wrist wraps, and bare wolf feet. Fur coverage remains natural and non-explicit.
+2. **Copper singlet look** — full dark charcoal wrestling singlet with muted copper side panels and seams, plus the same wrist wraps and bare wolf feet. The singlet covers the torso through the upper thighs and remains athletic rather than fetish-styled.
+
+The face, fur markings, ear notch, proportions, wrist wraps, and palette are identical between both looks. No readable logos, text, jewelry, or loose accessories.
+
+### Gym equipment language
+
+- Equipment must remain physically held, worn, braced against, or overlapped by Rook so the sprite stays one readable component.
+- Prefer compact matte-black equipment with copper grip accents: adjustable dumbbells, one kettlebell, a short curl bar, resistance band, or compact ab wheel.
+- Large machines, racks, benches, cables, mirrors, floor plates, and detached weights are excluded because they cannot remain readable and connected inside a `192 × 208` cell.
+- Equipment may change by animation row only when the row specification names it. Its material and visual language must remain consistent.
 
 ### Rendering direction
 
@@ -67,5 +76,6 @@ Before animation work begins, the approved canonical image must show one centere
 - unmistakably adult wolf anatomy and the intended athletic silhouette;
 - readable face, eyes, hands/paws, feet, ears, and tail at pet size;
 - no cropped body parts, detached effects, text, scenery, glow, or shadow;
-- clothing and markings consistent with this document;
+- both approved outfit variants shown as a coherent model sheet, with identical anatomy and markings;
+- at least one compact attached gym implement establishing the equipment design language;
 - enough empty padding for directional movement and jumping frames.

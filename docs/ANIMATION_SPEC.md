@@ -6,21 +6,21 @@ Rook targets the Codex v2 pet atlas: `1536 × 2288`, `8 × 11`, with `192 × 208
 
 | Row | State | Frames | Rook-specific performance |
 | ---: | --- | ---: | --- |
-| 0 | `idle` | 6 | Slow chest breathing, one blink, minute ear adjustment; feet and tail base stay planted. |
-| 1 | `running-right` | 8 | Controlled athletic travel to screen-right with alternating stride and compact arm swing. |
-| 2 | `running-left` | 8 | Matching travel to screen-left; derive by mirror only if ear notch, seams, and lighting remain valid. |
-| 3 | `waving` | 4 | One restrained open-paw greeting followed by a small warm smile; no wave marks. |
-| 4 | `jumping` | 5 | Compact squat, clean vertical jump, soft recovery through body position only; no floor cue. |
-| 5 | `failed` | 8 | Shoulders lower, ears angle back, then one hand rubs the back of his neck with an embarrassed half-smile. |
-| 6 | `waiting` | 6 | Weight settles evenly, one palm opens slightly, eyes and ears ask for the user's decision. |
-| 7 | `running` | 6 | Focused work state: grounded stance, subtle scanning gaze, flexed fingers, small decisive nod; not literal running. |
-| 8 | `review` | 6 | Arms settle loosely, head tilts, eyes track the result, then a measured approving nod. |
+| 0 | `idle` | 6 | **Shirtless.** Holds one matte-black kettlebell against the front of his thigh; slow chest breathing, blink, minute ear adjustment. |
+| 1 | `running-right` | 8 | **Copper singlet.** Controlled wrestler's lateral conditioning shuffle to screen-right, no equipment. |
+| 2 | `running-left` | 8 | **Copper singlet.** Matching conditioning shuffle to screen-left; generate independently because the ear notch and singlet panels are asymmetric. |
+| 3 | `waving` | 4 | **Shirtless.** One dumbbell stays held against the opposite hip while the free paw gives a restrained greeting; no wave marks. |
+| 4 | `jumping` | 5 | **Copper singlet.** Compact bodyweight squat-jump and soft recovery through body position only; no box, floor cue, or detached equipment. |
+| 5 | `failed` | 8 | **Shirtless.** Keeps a short curl bar touching both thighs, lowers shoulders and ears, then gives an embarrassed half-smile after a failed repetition. |
+| 6 | `waiting` | 6 | **Copper singlet.** Resistance band remains looped between both paws and under one planted foot; poised stance asks for approval before starting. |
+| 7 | `running` | 6 | **Shirtless.** Performs a controlled standing kettlebell curl/row cycle that reads as focused active work, not travel. |
+| 8 | `review` | 6 | **Copper singlet.** Checks wrist-wrap tension and shoulder alignment, then gives a measured approving nod; no separate prop. |
 
-All motion must come from the body and expression. Do not add speed lines, dust, floor shadows, floating icons, punctuation, UI, code, papers, or new props.
+All equipment must touch or overlap Rook's silhouette throughout every frame. Do not add speed lines, dust, floor shadows, floating icons, punctuation, UI, code, papers, racks, benches, cable machines, or detached weight plates.
 
 ## Look-direction mechanics
 
-Rook is humanoid, so the eyes lead, followed by eyelids and brow, then a restrained head/neck turn and slight upper-torso follow-through. The pelvis, feet, lower-body center, and tail base remain registered.
+The 16 look-direction cells use the **copper singlet look with no equipment** so gaze remains readable. Rook is humanoid, so the eyes lead, followed by eyelids and brow, then a restrained head/neck turn and slight upper-torso follow-through. The pelvis, feet, lower-body center, and tail base remain registered.
 
 - `000 up`: pupils and muzzle pitch upward; ears rise slightly; underside of muzzle becomes more visible.
 - `090 screen-right`: nose tip and pupils cross to screen-right of head center; left cheek becomes more visible.

@@ -15,6 +15,12 @@ Rook 是一個正在設計中的 Codex v2 動畫寵物：成熟、精壯、沉�
 
 角色與動作規格位於 `docs/`。本機生成資料放在 `pet-run/`，不納入 Git。
 
+```bash
+python3 scripts/check_project.py
+```
+
+上述命令驗證設計期骨架；完成 spritesheet 後使用 `python3 scripts/check_project.py --release` 執行發布前檢查。
+
 ## 開發原則
 
 1. `main` 保持可驗證的專案基線。
